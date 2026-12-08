@@ -608,12 +608,15 @@ root
 ![Pasted image 20260717232626.png](/img/user/CTFs/HTB/Images/Help%20Images/Pasted%20image%2020260717232626.png)
 Searched kernel version exploit online to find one on exploit-db. Copied script to target machine as `lpe.c` compiled with gcc as executable `lpe` and ran it. Root shell immediately spawned. Pwned.
 
-## Takeaways
-- Learn more about sql injection (blind, 2nd order, etc.)
-- look for password reuse opportunities
-- Beware rabbit holes. Make sure you take time to research **each** vuln listed for **each** service possible.
-- Sometimes scripts you find online won't work even though you do the syntax correctly. IDK what's up with that
-- When doing LPE always check for a kernel exploit first. They're usually just run and get root and a pretty easy vector to overlook.
-- Check if GET and POST params are injectable with sql injection.
-- Enumerate enumerate **ENUMERATE** Gah dammit
+## Final Thoughts
+>[!Takeaways]
+> - Learn more about sql injection (blind, 2nd order, etc.)
+> - look for password reuse opportunities
+> - Beware rabbit holes. Make sure you take time to research **each** vuln listed for **each** service possible.
+ > - Sometimes scripts you find online won't work even though you do the syntax correctly. IDK what's up with that
+ > - When doing LPE always check for a kernel exploit first. They're usually just run and get root and a pretty easy vector to overlook.
+ > - Check if GET and POST params are injectable with sql injection.
+ > - Enumerate enumerate **ENUMERATE** Gah dammit
+
+
 [[CTFs/HTB/Help#Contents\|Back to Top]]
